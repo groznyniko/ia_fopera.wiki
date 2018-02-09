@@ -1,4 +1,4 @@
-hector	guillaume	quentin_v	florian	SAM	9h
+hector	guillaume	quentin_v	florian	SAM	9h\n
 alexandre_g	clément			SAM	10h
 alexandre_t	pierre			SAM	11h
 alexis	alexandre	teddy	geraldine	SAM	12h
