@@ -1,33 +1,15 @@
-Hector Guillaume Quentin_v Florian
-
-ronan	quentin	aymeric	léo1
-
-dylan	quentin_d	mehdi	quentin_b
-
-benoit	eric	charles	thomas
-
-vincent	rida	fabien	
-
-xavier	benjamin	arthur	
-
-marc	bastien	maxime	guillaume
-
-nathan (Dispo pour groupe nathan.janeczko@epitech.eu)			
-
-clément			
-
-alexis	alexandre	teddy	geraldine
-
-alexandre_g		
-	
-cédric	étienne		
-
-maxime jeanin			
-
-julien	antoine	quantin_ca	charles-antony
-
-alexandre_t	pierre		
-
-william	théo	thibaud	
-
-Maxime_R Gaetan Antonin Luidgy
+hector	guillaume	quentin_v	florian	SAM	9h
+alexandre_g	clément			SAM	10h
+alexandre_t	pierre			SAM	11h
+alexis	alexandre	teddy	geraldine	SAM	12h
+benoit	eric	charles	thomas	SAM	13h30
+cédric	étienne			SAM	14h30
+dylan	quentin_d	mehdi	quentin_b	SAM	15h30
+julien	antoine	quantin_ca	charles-antony	SAM	16h30
+marc	bastien	maxime	guillaume	DIM	9h
+maxime_j	nathan			DIM	10h
+maxime_R	gaetan	antonin	luidgy	DIM	11h
+ronan	quentin	aymeric	léo1	DIM	12h
+vincent	rida	fabien		DIM	13h30
+william	théo	thibaud		DIM	14h30
+xavier	benjamin	arthur		DIM	15h30
