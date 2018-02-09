@@ -12,7 +12,7 @@ xavier	benjamin	arthur
 
 marc	bastien	maxime	guillaume
 
-nathan			
+nathan (Dispo pour groupe nathan.janeczko@epitech.eu)			
 
 clément			
 
