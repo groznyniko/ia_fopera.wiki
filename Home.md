@@ -16,7 +16,7 @@ julien	antoine	quantin_ca	charles-antony	SAM	16h30
 
 marc	bastien	maxime	guillaume	DIM	9h
 
-maxime_j	nathan			DIM	10h
+maxime_j	janecz_n		DIM	10h
 
 maxime_R	gaetan	antonin	luidgy	DIM	11h
 
