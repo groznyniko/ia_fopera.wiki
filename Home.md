@@ -16,13 +16,13 @@ julien	antoine	quantin_ca	charles-antony	SAM	16h30
 
 marc	bastien	maxime	guillaume	DIM	9h
 
-maxime_j	nathan		DIM	10h
+maxime_j		DIM	10h
 
 maxime_R	gaetan	antonin	luidgy	DIM	11h
 
 ronan	quentin	aymeric	léo1	DIM	12h
 
-vincent	rida	fabien		DIM	13h30
+vincent	rida	fabien	nathan	DIM	13h30
 
 william	théo	thibaud		DIM	14h30
 
