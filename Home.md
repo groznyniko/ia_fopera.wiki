@@ -1,4 +1,4 @@
-Me contacter par SKYPE quelques minutes en avance : niko_grozny
+**Me contacter par SKYPE quelques minutes en avance : niko_grozny**
 
 hector	guillaume	quentin_v	florian	SAM	9h
 
