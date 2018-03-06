@@ -1,3 +1,5 @@
+Me contacter par SKYPE quelques minutes en avance : niko_grozny
+
 hector	guillaume	quentin_v	florian	SAM	9h
 
 alexandre_g	clément			SAM	10h
